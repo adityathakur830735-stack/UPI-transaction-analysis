@@ -1,0 +1,18 @@
+LogisticRegression precision: 0.0018 recall: 0.3854 f1: 0.0035 roc_auc: 0.5056 pr_auc: 0.0019
+RandomForest precision: 0.0028 recall: 0.0312 f1: 0.0052 roc_auc: 0.4811 pr_auc: 0.0019
+amount                           0.166472
+hour_of_day                      0.128537
+sender_age_group_18-25           0.025559
+is_weekend                       0.025324
+transaction_type_P2P             0.023004
+transaction_type_P2M             0.022518
+device_type_Android              0.021146
+device_type_iOS                  0.021102
+network_type_4G                  0.020025
+network_type_5G                  0.019822
+merchant_category_Grocery        0.019798
+merchant_category_Other          0.019365
+sender_bank_SBI                  0.018978
+sender_bank_HDFC                 0.017852
+transaction_type_Bill Payment    0.017728
+dtype: float64
